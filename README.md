@@ -1,68 +1,74 @@
-
 <div align="center">
 
-# Hi, I'm Hetul Jyoti 👋
+# Hetul Jyoti
 
-### Data Engineering | AI & Data Science | Software Engineering
+**Computer Science Undergraduate · Data Engineering · AI & Data Science · Software Engineering**
 
-B.Tech CSE Student at Lovely Professional University
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hetul-jyoti/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/hetuljyoti237-max)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hetul.jyoti.hj@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=flat-square)](https://www.linkedin.com/in/hetul-jyoti/)
+[![Email](https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=58A6FF)](mailto:hetul.jyoti.hj@gmail.com)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I'm a Computer Science undergraduate interested in building data-driven systems and intelligent applications.
+I'm a 2nd-year B.Tech CSE student at **Lovely Professional University** (class of 2029). My main interests are **Data Engineering** and **AI & Data Science**, supported by backend development and software engineering. I like building practical applications, working with data and understanding how software systems work.
 
-- 📊 Exploring **Data Engineering, Analytics, and AI**
-- 💻 Working with **Python, Java, SQL, and PostgreSQL**
-- 🛠️ Interested in backend development and scalable software systems
-- ☁️ Exploring AWS and modern data platforms
-- 🎯 Focused on strengthening problem-solving skills and building practical projects
+**Exploring next:** Databricks and Snowflake
 
----
+## Technology Stack
 
-## 🛠️ Tech Stack
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=58A6FF)
+![C++](https://img.shields.io/badge/C%2B%2B-161B22?style=flat-square&logo=cplusplus&logoColor=58A6FF)
+![Java (learning)](https://img.shields.io/badge/Java_(learning)-161B22?style=flat-square&logo=openjdk&logoColor=58A6FF)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,postgres,mysql" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=aws,git,github,vscode,eclipse" />
-</p>
+**Databases**<br>
+![SQL](https://img.shields.io/badge/SQL-161B22?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=58A6FF)
+![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=58A6FF)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat" />
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" />
-</p>
+**Data & Visualization**<br>
+![Pandas](https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=58A6FF)
+![NumPy](https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=58A6FF)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-161B22?style=flat-square)
+![Plotly](https://img.shields.io/badge/Plotly-161B22?style=flat-square&logo=plotly&logoColor=58A6FF)
+![Excel](https://img.shields.io/badge/Excel-161B22?style=flat-square)
+![Chart.js](https://img.shields.io/badge/Chart.js-161B22?style=flat-square&logo=chartdotjs&logoColor=58A6FF)
 
----
+**Web & Applications**<br>
+![HTML](https://img.shields.io/badge/HTML-161B22?style=flat-square&logo=html5&logoColor=58A6FF)
+![CSS](https://img.shields.io/badge/CSS-161B22?style=flat-square&logo=css&logoColor=58A6FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=58A6FF)
+![Streamlit](https://img.shields.io/badge/Streamlit-161B22?style=flat-square&logo=streamlit&logoColor=58A6FF)
 
-## 📈 GitHub Statistics
+**Cloud & Tools**<br>
+![AWS S3](https://img.shields.io/badge/AWS_S3-161B22?style=flat-square)
+![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=58A6FF)
+![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=58A6FF)
+![VS Code](https://img.shields.io/badge/VS_Code-161B22?style=flat-square)
+![Eclipse](https://img.shields.io/badge/Eclipse-161B22?style=flat-square&logo=eclipseide&logoColor=58A6FF)
 
-<div align="center">
+## Selected Projects
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=hetuljyoti237-max&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+### Sales Analysis Dashboard
+An interactive Excel dashboard with PivotTables and slicers, plus a publicly deployed web version for sales analysis.<br>
+`Excel` `Python` `Pandas` `Plotly` `Streamlit`
+<!-- Add link: [Live app](YOUR_STREAMLIT_URL) -->
 
-<img height="165" src="https://streak-stats.demolab.com?user=hetuljyoti237-max&theme=tokyonight&hide_border=true" />
+### Solar Energy & Data Centres Analysis
+Cleaned and processed multiple datasets with 80,000+ rows to analyse the relationship between renewable energy and data centres.<br>
+`Python` `Data Cleaning` `Data Analysis`
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hetuljyoti237-max&layout=compact&theme=tokyonight&hide_border=true" />
+### NEXUS AI Website
+A static website with charts and icons, hosted using AWS S3 static website hosting.<br>
+`HTML` `CSS` `JavaScript` `Chart.js` `Lucide` `AWS S3`
+<!-- Add link: [Live site](YOUR_S3_URL) -->
 
-</div>
+### Community Tree Plantation Initiative
+Participated in a community initiative with NGO Fikarehond to plant 200+ Neem and Beed trees.
 
----
+## Connect
 
-<div align="center">
-
-### Let's Connect and Build Something!
-
-**Email:** hetul.jyoti.hj@gmail.com
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/hetul-jyoti/) · [Email](mailto:hetul.jyoti.hj@gmail.com) · [GitHub](https://github.com/hetuljyoti237-max)
